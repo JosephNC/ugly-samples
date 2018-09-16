@@ -2,3 +2,7 @@
 .selector-2 {
     color: green; background-color: blue;
 }
+
+.selector-1, .selector-2 {
+    color: green; background-color: blue;
+}
